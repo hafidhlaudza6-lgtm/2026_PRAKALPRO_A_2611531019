@@ -1,10 +1,12 @@
-Absensi = input().split()
-yang_ada = input().split()
-hadir = set(yang_ada)
-belum_hadir = set(Absensi) - hadir
-print(f"Submitted: {len(hadir)} students")
-print(f"Not submitted: {len(belum_hadir)} students")
+Data = input("Masukkan absensi: ").split()
+Data_ = input("Penyerahan tugas: ").split()
 
-for nomor in Absensi:
-    if nomor not in hadir:
+Tugas_yang_diserahkan = set(Data_)
+Tugas_yang_belum_diserahkan = set(Data) - Tugas_yang_diserahkan
+
+print(f"Submitted: {len(Tugas_yang_diserahkan)} students")
+print(f"Not submitted: {len(Tugas_yang_belum_diserahkan)} students")
+
+for nomor in Data:
+    if nomor not in Tugas_yang_diserahkan:
         print(nomor)
