@@ -3,8 +3,7 @@ codes = input("Course codes: ").split()
  
 for code in codes:
     if code in rooms:
-         room = rooms[code]
-         print(code, "->", room)
+        room = rooms[code]
+        print(code, "->", room)
     else:
-         print(code, "->", "Unknow Room")
-         
+        print(code, "->", "Unknow room")
